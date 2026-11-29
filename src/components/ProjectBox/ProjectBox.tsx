@@ -1,6 +1,6 @@
 import styles from './ProjectBox.module.css'
 
-import { useState, useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
 import GITHUB_ICON from '../../assets/images/github.svg'
 
@@ -22,9 +22,7 @@ interface ProjectBoxProp {
 
 export default function ProjectBox({ project }: ProjectBoxProp) {
 
-    const divRef = useRef(null);
-
-    const [speed, SetSpeed] = useState<number>(project.process)
+    const divRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         const el = divRef.current;
@@ -35,7 +33,7 @@ export default function ProjectBox({ project }: ProjectBoxProp) {
             { transform: `rotate(360deg)` },
         ],
         {
-            duration: speed,
+            duration: project.process,
             iterations: Infinity
         })
 
