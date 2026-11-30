@@ -6,8 +6,8 @@
         "github": "https://github.com/G4brielXavier/zigurate-dsl",
         "website": "https://ziguratedsl.vercel.app",
         "stack": ["Rust"],
-        "status": "MVP Beta Active",
-        "process": 1500,
+        "status": "Archived",
+        "process": 0,
         "objetive": "I wanted to create a DSL to organize and index concepts from my own worlds, something like a local database. That's why I designed the ZigurateDSL."
     },
     {
@@ -17,8 +17,8 @@
         "github": "https://github.com/G4brielXavier/Olam",
         "website": "https://github.com/G4brielXavier/Olam",
         "stack": ["Rust"],
-        "status": "Active",
-        "process": 4000,
+        "status": "Archived",
+        "process": 0,
         "objetive": "I designed it just to organize my world's timelines."
     },
     {
